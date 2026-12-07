@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AK Cinematic | Photography & Digital Printing</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #161515;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: #101010;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #e5b84b;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 22px;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #e5b84b;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 20px;
+    background: linear-gradient(#0009,#000b),
+    url('https://images.unsplash.com/photo-1492691527719-9d1e07e534b4')
+    center/cover;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 7vw, 75px);
+    color: #e5b84b;
+}
+
+.hero p {
+    font-size: 19px;
+    margin: 20px 0;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 28px;
+    background: #e5b84b;
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    margin: 8px;
+}
+
+section {
+    padding: 75px 8%;
+    text-align: center;
+}
+
+h2 {
+    font-size: 36px;
+    color: #e5b84b;
+    margin-bottom: 35px;
+}
+
+.services {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(230px,1fr));
+    gap: 25px;
+}
+
+.card {
+    background: #171717;
+    padding: 30px;
+    border: 1px solid #333;
+    border-radius: 12px;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #e5b84b;
+}
+
+.card h3 {
+    color: #e5b84b;
+    margin: 15px 0;
+}
+
+.card p {
+    color: #ccc;
+    line-height: 1.6;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap: 20px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.contact {
+    background: #111;
+}
+
+.contact p {
+    margin: 18px;
+    font-size: 18px;
+}
+
+.contact a {
+    color: #e5b84b;
+    text-decoration: none;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #050505;
+    color: #aaa;
+}
+
+@media(max-width:600px) {
+    header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 13px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">AK CINEMATIC</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <div>
+        <h1>AK CINEMATIC</h1>
+        <p>Capture Moments. Create Designs. Print Excellence.</p>
+        <a href="#services" class="btn">Explore Services</a>
+        <a href="#contact" class="btn">Contact Us</a>
+    </div>
+</div>
+
+<section id="services">
+    <h2>Our Services</h2>
+
+    <div class="services">
+
+        <div class="card">
+            <h3>🎥 Cinematic Shoot</h3>
+            <p>Professional cinematic photography, videography,
+            event shoots and creative video production.</p>
+        </div>
+
+        <div class="card">
+            <h3>🎨 Banner Editing</h3>
+            <p>Creative birthday banners, business posters,
+            social media designs and custom graphics.</p>
+        </div>
+
+        <div class="card">
+            <h3>🖨️ Digital Printing</h3>
+            <p>High-quality digital printing, flex banners,
+            posters, invitations and custom prints.</p>
+        </div>
+
+        <div class="card">
+            <h3>📸 Photo Editing</h3>
+            <p>Professional photo retouching, cinematic
+            effects and creative photo manipulation.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="gallery">
+    <h2>Our Creative World</h2>
+    <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32" alt="Camera">
+        <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4" alt="Photography">
+        <img src="https://images.unsplash.com/photo-1542038784456-1ea8e935640e" alt="Creative shoot">
+        <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a" alt="Creative design">
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <p>Let's create something amazing together!</p>
+
+    <p>📞 Phone:
+    <a href="tel:9272451296">9272451296</a></p>
+
+    <p>✉ Email:
+    <a href="mailto:kadamalok66@gmail.com">
+    kadamalok66@gmail.com</a></p>
+
+    <p>📍 Available for creative projects and printing enquiries</p>
+
+    <a class="btn" href="https://wa.me/919272451296">
+    WhatsApp Us</a>
+
+    <a class="btn" href="mailto:kadamalok66@gmail.com?subject=AK%20Cinematic%20Enquiry">
+    Send Email</a>
+</section>
+
+<footer>
+    <p>© 2026 AK Cinematic. All Rights Reserved.</p>
+    <p>Designed with Creativity ❤️</p>
+</footer>
+
+</body>
+</html>
